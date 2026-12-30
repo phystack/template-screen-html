@@ -1,6 +1,7 @@
 {
   "name": "grid-html-app",
   "version": "0.1.1",
+  "license": "MIT",
   "private": true,
   "homepage": "./",
   "scripts": {
@@ -13,7 +14,7 @@
   "devDependencies": {
     "@phystack/cli": "^6.2.0",
     "http-server": "^14.1.1",
-    "rimraf": "^5.0.7",
+    "rimraf": "^6.1.7",
     "rsync": "^0.6.1"
   }
 }
