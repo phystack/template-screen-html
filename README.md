@@ -1,5 +1,8 @@
 # template-screen-html
 
+[![CI](https://github.com/phystack/template-screen-html/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/phystack/template-screen-html/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Starter template for plain HTML screen apps on the PhyStack digital signage platform. Used by `@phystack/cli` to scaffold new projects -- not deployed directly.
 
 ## Overview
