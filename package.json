@@ -12,7 +12,7 @@
   },
   "dependencies": {},
   "devDependencies": {
-    "@phystack/cli": "^6.2.0",
+    "@phystack/cli": "^7.3.2",
     "http-server": "^14.1.1",
     "rimraf": "^6.1.7",
     "rsync": "^0.6.1"
